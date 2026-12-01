@@ -82,3 +82,7 @@ Abrir o aplicativo com antecedência e aguardar a conexão. O plano gratuito pod
 Aponte a câmera do celular para o código e toque em **Experimentar como visitante**. No Centro, abra **Manhã de jogos na quadra** para consultar local, horário e vagas. Toque em **Quero participar** e confirme para ver o comprovante de inscrição. Na aba **Publicar**, você também pode criar um aviso fictício e depois editar ou remover sua publicação.
 
 A edição da feira usa as telas Flutter do Android e uma API com PostgreSQL próprio. “Experimentar como visitante” cria uma sessão individual de morador no Centro. Cadastro e login continuam disponíveis. Use dados fictícios ao publicar. O projeto Neon VivaBairro-EXPOUNA recebe os oito autores, eventos, avisos, ilustrações e respostas do gerador da demonstração. As datas relativas são calculadas na primeira carga. O evento de uma vaga do ensaio também está incluído, com autoria fictícia. A conexão é restrita ao banco da feira no início do serviço. As ações dos visitantes ficam no ambiente da feira.
+
+## Aparência
+
+O app oferece tema claro e escuro em **Meu perfil → Modo escuro**. A escolha é salva no dispositivo. A versão atualizada do código foi verificada no emulador Android API 36.

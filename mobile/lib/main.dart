@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import 'api.dart';
 import 'ui.dart';
@@ -12,10 +13,35 @@ void main() {
   runApp(const VivaBairroApp());
 }
 
-class VivaBairroApp extends StatelessWidget {
+final ValueNotifier<ThemeMode> vivaTheme = ValueNotifier(ThemeMode.light);
+
+Future<void> setVivaDarkMode(bool enabled) async {
+  vivaTheme.value = enabled ? ThemeMode.dark : ThemeMode.light;
+  final prefs = await SharedPreferences.getInstance();
+  await prefs.setBool('dark_mode', enabled);
+}
+
+class VivaBairroApp extends StatefulWidget {
   const VivaBairroApp({super.key});
   @override
-  Widget build(BuildContext context) => MaterialApp(
+  State<VivaBairroApp> createState() => _VivaBairroAppState();
+}
+
+class _VivaBairroAppState extends State<VivaBairroApp> {
+  @override
+  void initState() {
+    super.initState();
+    SharedPreferences.getInstance().then((prefs) {
+      vivaTheme.value = prefs.getBool('dark_mode') == true
+          ? ThemeMode.dark
+          : ThemeMode.light;
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) => ValueListenableBuilder<ThemeMode>(
+    valueListenable: vivaTheme,
+    builder: (context, themeMode, _) => MaterialApp(
     title: 'VivaBairro',
     locale: const Locale('pt', 'BR'),
     supportedLocales: const [Locale('pt', 'BR')],
@@ -137,8 +163,37 @@ class VivaBairroApp extends StatelessWidget {
         ),
       ),
     ),
+    darkTheme: ThemeData(
+      useMaterial3: true,
+      brightness: Brightness.dark,
+      colorScheme: ColorScheme.fromSeed(
+        seedColor: teal,
+        brightness: Brightness.dark,
+        primary: const Color(0xFF86D3D5),
+        secondary: const Color(0xFFFFA780),
+      ),
+      scaffoldBackgroundColor: const Color(0xFF11191E),
+      appBarTheme: const AppBarTheme(
+        backgroundColor: Color(0xFF11191E),
+        foregroundColor: Color(0xFFF1F5F7),
+      ),
+      cardTheme: CardThemeData(
+        elevation: 0,
+        color: const Color(0xFF1D292F),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(20),
+          side: const BorderSide(color: Color(0xFF3B5058)),
+        ),
+      ),
+      inputDecorationTheme: InputDecorationTheme(
+        filled: true,
+        fillColor: const Color(0xFF1D292F),
+        border: OutlineInputBorder(borderRadius: BorderRadius.circular(14)),
+      ),
+    ),
+    themeMode: themeMode,
     home: const SessionGate(),
-  );
+  ));
 }
 
 class SessionGate extends StatefulWidget {

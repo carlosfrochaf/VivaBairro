@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../main.dart' show vivaTheme, setVivaDarkMode;
 
 import '../api.dart';
 import '../ui.dart';
@@ -271,6 +272,17 @@ class _ProfileScreenState extends State<ProfileScreen> {
               child: Text(busy ? 'Salvando…' : 'Salvar perfil'),
             ),
           ],
+        ),
+        ListTile(
+          leading: const Icon(Icons.dark_mode_outlined),
+          title: const Text('Modo escuro'),
+          trailing: ValueListenableBuilder<ThemeMode>(
+            valueListenable: vivaTheme,
+            builder: (context, mode, _) => Switch(
+              value: mode == ThemeMode.dark,
+              onChanged: setVivaDarkMode,
+            ),
+          ),
         ),
         ListTile(
           leading: const Icon(Icons.lock_outline),

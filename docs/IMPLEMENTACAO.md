@@ -166,3 +166,7 @@ As consultas automatizadas a `/health` e `/api/config` voltam a responder **HTTP
 ### Ensaio público da EXPOUNA em 25/11/2026
 
 No navegador, uma sessão de visitante abriu o feed do Centro, consultou o evento “Manhã de jogos na quadra” e recebeu a confirmação de inscrição. Pela API pública, duas sessões de visitantes permitiram verificar o ciclo de um aviso. O autor criou, editou e removeu a publicação. O segundo visitante viu a edição no feed e, após a remoção, a publicação saiu da busca. O QR code foi decodificado e seu conteúdo conferido com o endereço publicado no Render.
+
+### Modo escuro — 1/12/2026
+
+Adicionada preferência de modo escuro no perfil. A escolha aplica tema escuro Material 3 no aplicativo e fica salva localmente no dispositivo, mantendo-se após fechar e abrir novamente. O seletor altera a aparência sem mudar os dados da conta. Revisão visual realizada no emulador Android 16/API 36, incluindo perfil e navegação inferior. Build debug x86_64 instalado e aberto no emulador; análise estática Flutter sem problemas. Ainda não foi feita revisão visual de todas as telas neste tema.
