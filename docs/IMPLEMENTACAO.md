@@ -170,3 +170,7 @@ No navegador, uma sessão de visitante abriu o feed do Centro, consultou o event
 ### Modo escuro — 1/12/2026
 
 Adicionada preferência de modo escuro no perfil. A escolha aplica tema escuro Material 3 no aplicativo e fica salva localmente no dispositivo, mantendo-se após fechar e abrir novamente. O seletor altera a aparência sem mudar os dados da conta. Revisão visual realizada no emulador Android 16/API 36, incluindo perfil e navegação inferior. Build debug x86_64 instalado e aberto no emulador; análise estática Flutter sem problemas. Ainda não foi feita revisão visual de todas as telas neste tema.
+
+### Publicação de APKs com tema escuro — 02/12/2026
+
+A release `demo-2026-12-02-dark-mode` disponibiliza APKs debug ARM64 e ARM32, além do x86_64 para emulador, acompanhados por `SHA256SUMS.txt`. O código correspondente está no commit `a833efb`. A interface do modo escuro foi inspecionada no emulador API 36; os pacotes ARM não tiveram teste em aparelho físico. O link principal e o QR code da demo web permanecem iguais, pois a URL do Render não mudou.

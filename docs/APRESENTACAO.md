@@ -5,14 +5,15 @@
 
 ## Baixar o aplicativo Android
 
-- [Baixar APK ARM64 — celulares Android compatíveis](https://github.com/carlosfrochaf/VivaBairro/releases/download/demo-2026-11-24-r2/VivaBairro-online-arm64-debug.apk)
-- [Baixar APK ARM32 — alternativa para aparelhos dessa arquitetura](https://github.com/carlosfrochaf/VivaBairro/releases/download/demo-2026-11-24-r2/VivaBairro-online-arm32-debug.apk)
-- [Ver release e instruções de download](https://github.com/carlosfrochaf/VivaBairro/releases/tag/demo-2026-11-24-r2)
-- [Conferir hashes SHA-256](https://github.com/carlosfrochaf/VivaBairro/releases/download/demo-2026-11-24-r2/SHA256SUMS.txt)
+- [Baixar APK ARM64 — celulares Android compatíveis](https://github.com/carlosfrochaf/VivaBairro/releases/download/demo-2026-12-02-dark-mode/VivaBairro-online-arm64-debug.apk)
+- [Baixar APK ARM32 — alternativa para aparelhos dessa arquitetura](https://github.com/carlosfrochaf/VivaBairro/releases/download/demo-2026-12-02-dark-mode/VivaBairro-online-arm32-debug.apk)
+- [Baixar APK x86_64 — emulador Android](https://github.com/carlosfrochaf/VivaBairro/releases/download/demo-2026-12-02-dark-mode/VivaBairro-online-x86_64-debug.apk)
+- [Ver release e instruções de download](https://github.com/carlosfrochaf/VivaBairro/releases/tag/demo-2026-12-02-dark-mode)
+- [Conferir hashes SHA-256](https://github.com/carlosfrochaf/VivaBairro/releases/download/demo-2026-12-02-dark-mode/SHA256SUMS.txt)
 
 Os APKs desta release usam a API HTTPS do Render, conectada ao banco compartilhado no Neon. Após instalar, entrar ou criar uma conta e selecionar Centro, Jardim Aurora ou Vila Esperança para consultar os exemplos disponíveis. Os dados ficam no servidor, não dentro do APK; é necessário acesso à internet e disponibilidade do serviço. Não há senha pública para contas online nem credenciais administrativas no pacote.
 
-Esta é uma compilação debug de demonstração revisada em 24/11/2026. A release r2 corrige entrada de horário em 24 horas, mensagens de remoção e retorno da conexão. O ARM64 é conferido no emulador API 36; ARM32 é compilado e inspecionado, sem execução registrada. Nenhuma variante tem teste físico registrado. Se o Android solicitar autorização para instalar o arquivo, o próprio usuário deve revisar a origem e decidir se autoriza.
+Esta é uma compilação debug de demonstração revisada em 02/12/2026. A release atual adiciona preferência de tema escuro, salva a escolha no dispositivo e mantém os ajustes da revisão anterior. O ARM64 é conferido no emulador API 36; ARM32 é compilado e inspecionado, sem execução registrada. Nenhuma variante tem teste físico registrado. Se o Android solicitar autorização para instalar o arquivo, o próprio usuário deve revisar a origem e decidir se autoriza.
 
 ## Preparação online
 
