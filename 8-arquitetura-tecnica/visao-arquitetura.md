@@ -1,6 +1,6 @@
 # Arquitetura do VivaBairro
 
-Flutter/Dart no aplicativo Android e na edição web da feira, Fastify/TypeScript na API Node.js e PostgreSQL na persistência. Render executa a API e serve a edição web. Neon fornece o PostgreSQL. O APK normal usa o banco da aplicação; a edição web da feira usa um banco separado para manter os dados de apresentação isolados. O estado da publicação está em [implantação](../docs/IMPLANTACAO.md).
+Flutter/Dart no aplicativo Android e numa prévia web limitada para a feira, Fastify/TypeScript na API Node.js e PostgreSQL na persistência. Render executa a API e serve a prévia web. Neon fornece o PostgreSQL. O APK normal usa o banco da aplicação; a prévia da feira usa um banco separado para isolar os dados de apresentação. Ela demonstra fluxos selecionados e não tem paridade garantida com o APK. O estado da publicação está em [implantação](../docs/IMPLANTACAO.md).
 
 ## Componentes e comunicação
 
@@ -9,7 +9,7 @@ flowchart TB
   pessoa[Morador, moderador ou administrador]
   subgraph produto[VivaBairro]
     mobile[Flutter Android: interface e sessão]
-    feira[Flutter Web: demo da feira]
+    feira[Flutter Web: prévia da feira]
     api[Fastify no Render: regras e autorização]
     banco[(PostgreSQL no Neon: dados e imagens)]
     bancoFeira[(PostgreSQL Neon EXPOUNA: dados fictícios isolados)]
@@ -23,7 +23,7 @@ flowchart TB
   api -.->|Fila: configuração pendente| smtp[Provedor SMTP externo]
 ~~~
 
-Setas contínuas representam os caminhos disponíveis; pontilhadas indicam integração pendente. O serviço da feira usa a mesma base de código da API, configurada para um PostgreSQL separado. Localmente, API e PostgreSQL rodam no computador. O emulador usa 10.0.2.2 para alcançar a API. A edição web da feira permite testar pelo navegador, enquanto o APK continua sendo a experiência nativa para Android.
+Setas contínuas representam os caminhos disponíveis; pontilhadas indicam integração pendente. O serviço da feira usa a mesma base de código da API, configurada para um PostgreSQL separado. A interface web é uma compilação própria em `api/fair-web`. Uma alteração no app Flutter não chega automaticamente à prévia: é preciso recompilar para Web e publicar os arquivos gerados. Alterações da API chegam pelo deploy do serviço no Render. Localmente, API e PostgreSQL rodam no computador. O emulador usa 10.0.2.2 para alcançar a API. A prévia permite demonstrar fluxos selecionados pelo navegador; o APK continua sendo a experiência nativa para Android.
 
 ## Responsabilidades e dados
 
@@ -37,4 +37,4 @@ Fotos são validadas e redimensionadas, com metadados removidos, e ficam no Post
 
 SMTP está preparado, sem provedor conectado. Push e IA externa não estão implementados no aplicativo; avisos funcionam manualmente. Não existe integração com sistemas internos de prefeitura. Validar representante municipal, retenção, limpeza de imagens abandonadas, backup e operação ainda exige decisões.
 
-O diagrama representa o aplicativo Android, a edição web da feira e seus serviços. As integrações pendentes permanecem identificadas para não sugerir funcionalidades disponíveis.
+O diagrama representa o aplicativo Android, a prévia web da feira e seus serviços. As integrações pendentes permanecem identificadas para não sugerir funcionalidades disponíveis.

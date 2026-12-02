@@ -1,6 +1,6 @@
 # Aplicativo e ambiente de demonstração
 
-O VivaBairro possui um aplicativo Flutter para Android conectado à [API de demonstração](https://vivabairro-api.onrender.com), no Render, e ao banco PostgreSQL no Neon. Contas e publicações persistem entre reinícios da API. A edição Flutter Web da feira está em [URL própria](https://vivabairro-expouna.onrender.com) e usa um banco PostgreSQL separado para isolar as interações de apresentação.
+O VivaBairro possui um aplicativo Flutter para Android conectado à [API de demonstração](https://vivabairro-api.onrender.com), no Render, e ao banco PostgreSQL no Neon. Contas e publicações persistem entre reinícios da API. Uma [prévia Flutter Web](https://vivabairro-expouna.onrender.com) demonstra fluxos selecionados na feira e usa um banco PostgreSQL separado. A interface Web é compilada à parte e não recebe automaticamente cada mudança feita no APK.
 
 ## Conteúdo para apresentação
 

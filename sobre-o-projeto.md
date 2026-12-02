@@ -10,7 +10,7 @@ Autores podem editar, atualizar ou remover suas publicações. Denúncias levam 
 
 ## Implementação atual
 
-O VivaBairro é um aplicativo Flutter para Android, com API Node.js/Fastify e PostgreSQL. O código fica em mobile/ e api/, no mesmo repositório da documentação. Render executa a API e Neon mantém o banco. A edição web Flutter da feira usa um ambiente e banco separados para demonstração.
+O VivaBairro é um aplicativo Flutter para Android, com API Node.js/Fastify e PostgreSQL. O código fica em mobile/ e api/, no mesmo repositório da documentação. Render executa a API e Neon mantém o banco. Uma prévia Flutter Web demonstra fluxos selecionados na feira, usa ambiente e banco separados e é recompilada à parte do APK.
 
 Há dados fictícios, fluxos de conta, eventos, avisos, colaboração e administração. Notificações internas funcionam; e-mail externo, push e IA externa não estão conectados. O estado verificável e as limitações estão em [implementação](docs/IMPLEMENTACAO.md), e a publicação em [hospedagem](docs/IMPLANTACAO.md).
 

@@ -43,7 +43,7 @@ As telas propostas ainda precisam ser percorridas com participantes. Registrar v
 
 ## Aplicação nas telas Android
 
-O SVG de alta fidelidade confirmado permanece a referência, com cópia em [docs/design](../docs/design/vivabairro_a3_prototipo-mobile.svg). O app Flutter também possui telas de segurança da conta, filtros, moderação, revisão e administração. A edição Flutter Web é usada na feira e tem banco separado; não substitui a experiência Android nem altera o protótipo original. A verificação nativa está registrada em [implementação](../docs/IMPLEMENTACAO.md).
+O SVG de alta fidelidade confirmado permanece a referência, com cópia em [docs/design](../docs/design/vivabairro_a3_prototipo-mobile.svg). O app Flutter também possui telas de segurança da conta, filtros, moderação, revisão e administração. A prévia Flutter Web da feira demonstra alguns fluxos e usa banco separado; ela não tem paridade garantida com o APK nem substitui a experiência Android. Alterações no Flutter só chegam à prévia Web quando recompiladas e publicadas separadamente. A verificação nativa está registrada em [implementação](../docs/IMPLEMENTACAO.md).
 
 ![Feed no Android com dados fictícios](../docs/screenshots/android-feed.png)
 
