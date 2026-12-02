@@ -3,7 +3,7 @@
 > **Verificação de 24/11/2026: fluxo principal online conferido no emulador.** O APK ARM64 baixado do GitHub acessa os exemplos do Neon. O responsável realiza cadastro, saída e novo login; a revisão percorre aviso, edição, resposta, resolução, remoção e participação em evento. A falha inicial é recuperada com Tentar novamente. O HTTP 403 observado em consultas automatizadas é um desafio do Cloudflare e não foi reproduzido nesses fluxos nativos. Detalhes, correções e limites estão no registro desta data ao final da página.
 
 
-O VivaBairro é um aplicativo Flutter para Android com API Fastify/TypeScript e PostgreSQL. A demonstração usa [Render](https://vivabairro-api.onrender.com) para a API e Neon para o banco. Esta página consolida o estado verificado até 24/11/2026. Requisitos desejados e funções disponíveis não são a mesma coisa. Os registros datados abaixo preservam o escopo e os resultados de cada revisão.
+O VivaBairro é um aplicativo Flutter para Android com API Fastify/TypeScript e PostgreSQL. A demonstração Android usa [Render](https://vivabairro-api.onrender.com) para a API e Neon para o banco. A edição web da feira tem serviço e banco isolados. Esta página consolida o estado verificado até 02/12/2026, preservando os registros datados das revisões anteriores. Requisitos desejados e funções disponíveis não são a mesma coisa.
 
 ## Base verificada em 16/11/2026
 

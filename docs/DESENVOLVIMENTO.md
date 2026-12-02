@@ -18,7 +18,7 @@ Este repositório reúne aplicativo, API, testes e [documentação do produto](h
 
 Use Node.js 24 e Flutter 3.47.9. O Flutter é um SDK de desenvolvimento: `pubspec.yaml` declara dependências e restrições, mas não baixa o compilador. A versão está registrada em `.fvmrc` para uso opcional com FVM. O script abaixo procura o SDK em `FLUTTER_ROOT`, `.fvm/flutter_sdk`, `.tools/flutter` ou `~/development/flutter`, sem alterar o PATH.
 
-Nesta máquina o SDK já está em `C:\Users\Patrick\development\flutter`. Android Studio, SDK API 36 e o emulador VivaBairro_API_36 foram instalados após autorização do responsável. A prévia web continua disponível; o estado da validação nativa está em docs/IMPLEMENTACAO.md.
+Nesta máquina o SDK já está configurado pelo projeto. Android Studio, SDK API 36 e o emulador VivaBairro_API_36 estão disponíveis. Há uma edição Flutter Web pública para demonstração da feira, com ambiente de dados separado; ela não substitui a validação nativa. O estado dos testes está em [implementação](IMPLEMENTACAO.md).
 
 Na raiz, instale as dependências:
 

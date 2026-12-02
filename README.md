@@ -20,7 +20,7 @@ A implementação atual usa **Flutter para Android, API Fastify/TypeScript e Pos
 | --- | --- |
 | mobile/ | Aplicativo Flutter e testes |
 | api/ | API, migrações SQL e testes de integração |
-| app/ | Demonstração web de apoio, com execução e dados independentes |
+| app/ | Protótipo Alfa web legado, executado localmente com dados fictícios em memória |
 | Pastas numeradas e SUMMARY.md | Documentação funcional e navegação do GitBook |
 | docs/ | Desenvolvimento, operação e evidências |
 | assets/ e docs/design/ | Diagramas e SVGs de referência |

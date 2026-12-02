@@ -2,7 +2,7 @@
 
 ## O que o VivaBairro pretende oferecer
 
-O VivaBairro é um aplicativo Flutter para Android, com prévia web de apoio, para consultar e publicar informações por bairro. A implementação atual cobre:
+O VivaBairro é um aplicativo Flutter para Android para consultar e publicar informações por bairro. Há também uma edição Flutter Web para a feira, publicada em URL própria e ligada a um banco isolado para demonstração. A implementação atual cobre:
 
 - feed de eventos, avisos e comunicados oficiais;
 - busca por texto, bairro, categoria e período;

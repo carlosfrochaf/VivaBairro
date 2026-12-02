@@ -35,7 +35,7 @@ Os requisitos descrevem comportamentos e qualidades esperadas. A cobertura atual
 | RNF-07 Recuperação | Falha de IA ou conexão não deve descartar texto já inserido. | Interromper a chamada e a conexão em diferentes etapas; verificar recuperação do rascunho e fluxo manual. |
 | RNF-08 Manutenibilidade | Separar interface, regras de negócio, autorização, persistência e integrações externas. | Revisar a estrutura da implementação; documentar uma decisão quando a separação exigir uma exceção. |
 | RNF-09 Auditabilidade | Registrar ações municipais e de moderação com ator, escopo, item, motivo e data. | Conferir os registros ao conceder/revogar papel, moderar e revisar; definir retenção e acesso aos logs. |
-| RNF-10 Compatibilidade | Priorizar Android nas versões e aparelhos definidos pela equipe; manter a prévia web como apoio. | Registrar versão Android, aparelho ou emulador e resultado por fluxo. Documentar separadamente navegadores da prévia web. A matriz de dispositivos suportados ainda precisa de validação. |
+| RNF-10 Compatibilidade | Priorizar Android nas versões e aparelhos definidos pela equipe; a edição web atende à demonstração da feira. | Registrar versão Android, aparelho ou emulador e resultado por fluxo. A matriz de dispositivos Android suportados ainda precisa de validação. |
 
 ## Limites da assistência de IA
 
@@ -56,7 +56,7 @@ Esta atualização complementa o registro de 08/11 preservado abaixo. Em caso de
 | RF-11 a RF-14 | Regras de moderação, notificações e recursos verificados por HTTPS em 15/11. Designação e revogação percorridas no emulador online em 16/11, com confirmação do responsável e bloqueio após revogação na mesma sessão. Validação institucional da prefeitura continua pendente. |
 | RNF-03 e RNF-04 | API publicada por HTTPS no Render com banco Neon; operações autenticadas e autorização territorial verificadas. A publicação não está pendente. Isso não equivale a auditoria integral de segurança ou de segredos. |
 | RNF-02 e RNF-06 | 20 testes Flutter aprovados; o cenário administrativo inclui lista preenchida, texto ampliado e área de teclado. Revisão nativa da administração com fonte padrão. Acessibilidade completa e avaliação com moradores continuam pendentes. |
-| RNF-10 | Android 16/API 36 verificado em emulador. APKs debug por arquitetura disponíveis; teste físico e matriz de versões Android ainda pendentes. A prévia web é apoio, não substitui a validação Android. |
+| RNF-10 | Android 16/API 36 verificado em emulador. APKs debug por arquitetura disponíveis; teste físico e matriz de versões Android ainda pendentes. A edição web é o ambiente da feira e não substitui a validação Android. |
 
 Os demais limites do registro inicial permanecem, incluindo e-mail externo, push, IA externa, desempenho medido e operação com dados reais. Evidências e datas ficam em [implementação](../docs/IMPLEMENTACAO.md).
 
